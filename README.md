@@ -12,9 +12,8 @@ The prototype runs straight in the browser. No install, no login.
 
 | File | What it is |
 | --- | --- |
-| `index.html` | The clickable prototype (this is the page GitHub Pages serves) |
-| `meter-right-prototype.html` | The same prototype, kept as a separate copy |
-| `restaurant-landing.html` | Unrelated sample page kept from an earlier session |
+| `index.html` | The whole clickable prototype - the only page, and the one GitHub Pages serves |
+| `README.md` | This description of the project |
 
 ## Project details
 
